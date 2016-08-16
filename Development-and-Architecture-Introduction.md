@@ -2,4 +2,42 @@ The primary goal when RockMUD development started was to create a mud server tha
 
 In practical terms the above intends to say you'll encounter Character.getItem(player, command) rather than player.getItem(command).
 
-### An Example Command
+### Implementing a new command
+This is a quick run through of implementing a new command. This command should send a players hp to everyone in the current room.
+
+All incoming commands are parsed into a 'command object' It takes the following form:
+
+`{`
+	`cmd: cmdArr[0].toLowerCase(), // {cast} spark boar`
+	`msg: cmdArr.slice(1).join(' '), // cast {spark boar}`
+	`arg: cmdArr[1].toLowerCase(), // cast {spark} boar`
+	`input: cmdArr.slice(2).join(' '), // cast spark {boar ...}`
+	`number: 1, // argument target -- cast spark 2.boar`
+        `roomObj: roomObj // optional -- allows for commands to skip redundant room lookup
+`};`
+
+This command object's cmd property (command.cmd) is matched against the functions on the Commands module. If it's found the player object and the command object are passed in. All commands work this way, there is no command whitelist. 
+
+So to implement our 'report' command we add the following in src/Commands.js
+
+`Commands.prototype.report = function(player, command) {`
+    `var roomObj = World.getRoomObject(player.area, player.roomid);`
+   
+`    World.msgPlayer(player, {msg: 'You report your status to everyone in the room'});`
+
+    `World.msgRoom(roomObj, {`
+        `msg: player.displayName ' has ' +  player.chp + ' remaining hps.',`
+        `playerName: player.name // if this property is found the passed in names do not get the message`
+    `});`
+`};`
+
+Now a player can type report and the following output can be expected:
+
+**The player gets:**
+
+> You report your status to everyone in the room
+
+**Everyone else in the room receives:**
+
+> Ghar has 55 remaining hps.
+ 
