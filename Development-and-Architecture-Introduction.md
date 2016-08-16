@@ -9,10 +9,10 @@ All incoming commands are parsed into a 'command object' It takes the following 
 
 ```js
 {
-    cmd: cmdArr[0].toLowerCase(), // {cast} spark boar
-    msg: cmdArr.slice(1).join(' '), // cast {spark boar}
-    arg: cmdArr[1].toLowerCase(), // cast {spark} boar
-    input: cmdArr.slice(2).join(' '), // cast spark {boar ...}
+    cmd: '', // {cast} spark boar
+    msg: '', // cast {spark boar}
+    arg: '', // cast {spark} boar
+    input: '', // cast spark {boar ...}
     number: 1, // argument target -- cast spark 2.boar
     roomObj: roomObj // optional -- allows for commands to skip redundant room lookup
 }
