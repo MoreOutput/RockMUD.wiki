@@ -7,7 +7,7 @@ This is a quick run through of implementing a new command. This command should s
 
 All incoming commands are parsed into a 'command object' It takes the following form:
 
-```json
+```js
 {
     cmd: cmdArr[0].toLowerCase(), // {cast} spark boar
     msg: cmdArr.slice(1).join(' '), // cast {spark boar}
