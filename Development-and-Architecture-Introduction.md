@@ -22,16 +22,18 @@ This command object's cmd property (command.cmd) is matched against the function
 
 So to implement our 'report' command we add the following in src/Commands.js
 
-`Commands.prototype.report = function(player, command) {`
-    `var roomObj = World.getRoomObject(player.area, player.roomid);`
+```js
+Commands.prototype.report = function(player, command) {
+    var roomObj = World.getRoomObject(player.area, player.roomid);
    
-`    World.msgPlayer(player, {msg: 'You report your status to everyone in the room'});`
+    World.msgPlayer(player, {msg: 'You report your status to everyone in the room'});
 
-    `World.msgRoom(roomObj, {`
-        `msg: player.displayName ' has ' +  player.chp + ' remaining hps.',`
-        `playerName: player.name // if this property is found the passed in names do not get the message`
-    `});`
-`};`
+    World.msgRoom(roomObj, {
+        msg: player.displayName ' has ' +  player.chp + ' remaining hps.',
+        playerName: player.name // if this property is found the passed in names do not get the message
+    });
+};
+```
 
 Now a player can type report and the following output can be expected:
 
