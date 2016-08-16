@@ -7,14 +7,14 @@ This is a quick run through of implementing a new command. This command should s
 
 All incoming commands are parsed into a 'command object' It takes the following form:
 
-`{`
-	`cmd: cmdArr[0].toLowerCase(), // {cast} spark boar`
-	`msg: cmdArr.slice(1).join(' '), // cast {spark boar}`
-	`arg: cmdArr[1].toLowerCase(), // cast {spark} boar`
-	`input: cmdArr.slice(2).join(' '), // cast spark {boar ...}`
-	`number: 1, // argument target -- cast spark 2.boar`
-        `roomObj: roomObj // optional -- allows for commands to skip redundant room lookup
-`};`
+```{
+	cmd: cmdArr[0].toLowerCase(), // {cast} spark boar
+	msg: cmdArr.slice(1).join(' '), // cast {spark boar}
+	arg: cmdArr[1].toLowerCase(), // cast {spark} boar
+	input: cmdArr.slice(2).join(' '), // cast spark {boar ...}
+	number: 1, // argument target -- cast spark 2.boar
+        roomObj: roomObj // optional -- allows for commands to skip redundant room lookup
+};```
 
 This command object's cmd property (command.cmd) is matched against the functions on the Commands module. If it's found the player object and the command object are passed in. All commands work this way, there is no command whitelist. 
 
