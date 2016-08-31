@@ -47,9 +47,7 @@ Now a player can type report and the following output can be expected:
 > Ghar has 55 remaining hps.
  
 
-This should give you an idea of how RockMUD development generally works; every game command is implemented in this way. Ideally they should be written in a way that allows mobs and players to use them, so they can be used in AI.
-
-While game entities do not actually receive messages everyone else in the room would. For example if we wanted to fire this command from a mobs perspective (giving the room the mobs hps) we would do the following in the AI:
+This should give you an idea of how RockMUD development generally works; every game command is implemented in this way. Ideally they should be written in a way that allows mobs and players to use them, so they can be used in AI. As another example say we wanted to fire the report command from a mobs perspective (giving the room the mobs hps) we would do the following in the AI:
 
 ```js
 Cmd.report(mob);
