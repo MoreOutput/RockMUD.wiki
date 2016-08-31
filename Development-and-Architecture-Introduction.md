@@ -53,6 +53,6 @@ While game entities do not actually receive messages everyone else in the room w
 
 ```js
 Cmd.report(mob);
-// if we had a roomObj we would pass it in as a second parameter formatted like a commnad object
-// for example: Cmd.report(mob, {roomObj: roomObj});
+// if we had a roomObj we could redundant lookup with
+// Cmd.report(mob, {roomObj: roomObj});
 ```
