@@ -53,6 +53,6 @@ While game entities do not actually receive messages everyone else in the room w
 
 ```js
 Cmd.report(mob);
-// if we had a roomObj we could avoid a redundant lookup with
+// if we had a room object we could avoid a redundant lookup with
 // Cmd.report(mob, {roomObj: roomObj});
 ```
