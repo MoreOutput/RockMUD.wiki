@@ -21,19 +21,26 @@ When the MUD switches from night to day.
 When the MUD switches from day to night.
 
 ###Player Events###
-Player events can be attached to any game 'entity'. Both game creatures and players.
+Player events can be attached to any game entity. Both game creatures and players.
 
 ####onAlive(gameEntity, roomObj)####
-Fires every 700 milliseconds; by default RockMUD limits player onAlive() events from running 50% of the time. You can change this in ticks.js.
+Fires every 700 milliseconds. RockMUD limits player onAlive() events from running 50% of the time. You can change this in ticks.js.
 
 ####onCommand(player, roomObj, command)####
-Fired on each entered command from a player. This is limited to players only. In-game mobs can not leverage onCommand() or onSkill().
+Fired on each entered command from a player. This is limited to players only. In-game mobs currently cannot leverage onCommand() or onSkill().
 
-####onCommand(player, roomObj, command)####
-Fired on each entered command from a player. This is limited to players only. In-game mobs can not leverage onCommand() or onSkill()
+####onSkill(player, roomObj, skillObj)####
+Fired when a player uses a skill. This does not fire when passives are checked; just when a player uses a skill. Casting spells will not trigger this event.
 
-beforeSell -- fires befire the entity sells something; must return true if the transaction can continue
-onSell -- fires when the entity sells something
+####onSpell(gameEntity, roomObj, skillObj)####
+Fired when something casts a spell via cast, brandish, recite, etc.
+
+####beforeSell(gameEntity, roomObj, entityRequestingItem)####
+Fired when the gameEntity is called on to sell something. Must return true or the command will fail silently.
+
+####onSell(gameEntity, roomObj, entityRequestingItem, item)####
+Fired when the gameEntity sells something.
+
 onBuy -- when the entity buys something
 beforeMove -- Before moving, must return true to continue
 onMove -- On a successful call to the move command
@@ -66,5 +73,7 @@ onDrop
 beforeWear
 onWear
 onHit -- on each hit calculation if its a weapon
-
+onCrit
+beforeRemove
+onRemove
 
