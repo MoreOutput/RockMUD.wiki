@@ -1,4 +1,4 @@
-Below is the listing of default game events for RockMUD core. Each fires at a specific time; however, onAlive() fires every 700 milliseconds. This generalized check is ran in ticks.js. Most have been implemented.
+Below is the listing of default game events for RockMUD core. Each fires at a specific time; however, onAlive() fires every 700 milliseconds. This generalized check is ran in ticks.js. Most have been implemented. To understand the event system please read about AI Behaviors.
 
 ###Area events###
 These are typically setup or persistence related:
@@ -6,11 +6,21 @@ These are typically setup or persistence related:
 ####afterLoaded()####
 When the area is fully loaded on initial boot. This means the items and mobs are rolled and in their final place.
 
+####onReloaded()####
+When the area respawns.
 
-* onReloaded -- When the area respawns
-* beforeSave -- If the area is persisted this runs before it saves
+####beforeSave()####
+If the area is persisted this runs before it saves
 
-Player Events
+####onDay(area)###
+When the MUD switches from night to day.
+
+####onNight(area)###
+When the MUD switches from day to night.
+
+###Player Events###
+Player events can be attached to any game 'entity'. Both game creatures and players.
+
 onCommand
 onSkill
 
