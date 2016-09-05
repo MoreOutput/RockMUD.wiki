@@ -3,9 +3,9 @@ Below is the listing of default game events for RockMUD core. Each fires at a sp
 ###Area events###
 These are typically setup or persistence related:
 
-*onLoaded -- When the area is fully loaded in initial boot. This means the items and mobs are rolled and in their final place.
-*onReloaded -- When the area respawns
-*beforeSave -- If the area is persisted this runs before it saves
+* onLoaded -- When the area is fully loaded in initial boot. This means the items and mobs are rolled and in their final place.
+* onReloaded -- When the area respawns
+* beforeSave -- If the area is persisted this runs before it saves
 
 Player Events
 onCommand
