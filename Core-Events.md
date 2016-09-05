@@ -1,4 +1,6 @@
-Below is the listing of default game events for RockMUD core. Each fires at a specific time; however, onAlive() fires every 700 milliseconds. This generalized check is ran in ticks.js. Most have been implemented. To understand the event system please read about AI Behaviors.
+Below is the listing of default game events for RockMUD core. This generalized check is ran in ticks.js. Most have been implemented. To understand the event system please read about AI Behaviors.
+
+Each fires at a specific time; however, onAlive() fires every 700 milliseconds.
 
 ###Area events###
 These are typically setup or persistence related:
@@ -21,12 +23,15 @@ When the MUD switches from day to night.
 ###Player Events###
 Player events can be attached to any game 'entity'. Both game creatures and players.
 
-onCommand
-onSkill
+####onAlive(gameEntity, roomObj)####
+Fires every 700 milliseconds; by default RockMUD limits player onAlive() events from running 50% of the time. You can change this in ticks.js.
 
-Entity events are triggered by mobs and players
+####onCommand(player, roomObj, command)####
+Fired on each entered command from a player. This is limited to players only. In-game mobs can not leverage onCommand() or onSkill().
 
-onAlive -- mob event, fires every 700 milliseconds
+####onCommand(player, roomObj, command)####
+Fired on each entered command from a player. This is limited to players only. In-game mobs can not leverage onCommand() or onSkill()
+
 beforeSell -- fires befire the entity sells something; must return true if the transaction can continue
 onSell -- fires when the entity sells something
 onBuy -- when the entity buys something
