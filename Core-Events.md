@@ -1,7 +1,8 @@
 Below is the listing of default game events for RockMUD core. Each fires at a specific time; however, onAlive() fires every 700 milliseconds. This generalized check is ran in ticks.js. Most have been implemented.
 
 ###Area events###
-These are typically setup or persistence related: 
+These are typically setup or persistence related:
+
 *onLoaded -- When the area is fully loaded in initial boot. This means the items and mobs are rolled and in their final place.
 *onReloaded -- When the area respawns
 *beforeSave -- If the area is persisted this runs before it saves
