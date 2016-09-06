@@ -36,7 +36,7 @@ Switching the attackOnAlive property (which was put onto the entity when loaded)
 
 Events of any type can always be avoided by toggling prevent[eventName] = true. In this case mob.preventOnAlive = true. We don't want to do that here because it would prevent our wander behavior from firing.
 
-Some other options provided by **aggie.js**:
+Some other options provided by **ai/aggie.js**:
 
 ```js
 attackOnVisit: true, // fire onVisit
