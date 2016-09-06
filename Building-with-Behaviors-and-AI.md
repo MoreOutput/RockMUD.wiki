@@ -1,4 +1,6 @@
-AI scripts are loaded into memory when the server boots. Game entities reference these scripts via entries in their behaviors[] property. This allows for AI scripts to be used across entities; along with stacking. Along with these generic behaviors game entities can have functions directly attached to them.
+AI scripts are loaded into memory when the server boots. Game entities reference these scripts via entries in their behaviors[] property. This allows for AI scripts to be used across entities while providing a consistent implementation path. 
+
+Along with the generic behaviors game entities can have functions directly attached to them.
 
 Lets get to an example.
 
