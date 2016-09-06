@@ -10,8 +10,8 @@ Lets define a new mob. It should go into a rooms monsters[] array. For now let i
 All core behaviors are in /ai. In this case we will be using both the wander and the aggie behaviors.
 
 ```js
-// Both name and id properties are mandatory. Otherwise all items in a rooms monsters[] array are 
-// extended with the entity.json template
+// Both name and id properties are mandatory. Otherwise all items in a rooms
+// monsters[] array are extended with the entity.json template
 {
 name: 'Bugbear',
 id: '10',
