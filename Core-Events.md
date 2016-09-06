@@ -1,4 +1,4 @@
-Below is the listing of default game events for RockMUD core. This generalized check is ran in ticks.js. Most have been implemented. To understand the event system please read about AI Behaviors.
+Below is the listing of default game events for RockMUD core. To understand the event system please read about AI Behaviors.
 
 Each fires at a specific time; however, onAlive() fires every 700 milliseconds.
 
