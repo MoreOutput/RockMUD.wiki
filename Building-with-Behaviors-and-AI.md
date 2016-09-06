@@ -34,7 +34,7 @@ behaviors: [{module: 'wander'}, {module: 'aggie'}]
 
 Switching the attackOnAlive property (which was put onto the entity when loaded) to false will omit the onAlive aggie check. 
 
-Events of any type can always be avoided by toggling prevent[eventName] = false. In this case mob.preventOnAlive = true. We don't want to do that here because it would prevent our wander behavior from firing.
+Events of any type can always be avoided by toggling prevent[eventName] = true. In this case mob.preventOnAlive = true. We don't want to do that here because it would prevent our wander behavior from firing.
 
 Some other options provided by **aggie.js**:
 
