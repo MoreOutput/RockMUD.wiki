@@ -2,12 +2,14 @@ AI scripts are loaded into memory when the server boots. Game entities reference
 
 Along with the generic behaviors game entities can have functions directly attached to them -- within their respective area files.
 
+All behaviors are in /ai.
+
 Lets get to an example.
 
 ##Using core Behaviors##
-Lets define a new mob. It should go into a rooms monsters[] array. For now let it walk around an area and attack any encountered players.
+We will define a new mob. For now let it walk around an area and attack any encountered players.
 
-All core behaviors are in /ai. In this case we will be using both the wander and the aggie behaviors.
+In this case we will be using both the wander and the aggie behaviors.
 
 ```js
 // Both name and id properties are mandatory. Otherwise all items in a rooms
