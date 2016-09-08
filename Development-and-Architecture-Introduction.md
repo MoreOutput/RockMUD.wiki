@@ -54,3 +54,5 @@ Cmd.report(mob);
 // if we had a room object we could avoid a redundant lookup with
 // Cmd.report(mob, {roomObj: roomObj});
 ```
+
+If you wanted a player facing alias for our new report command you can expand the logic in your client file. RockMUDs public/js/rockmud-client.js serves as an example. This allows us to easily map various aliases to server commands while keeping a simple model. If you need more dynamic parsing, server side aliases, you can look at the createCommandObject function which generates the command object.
