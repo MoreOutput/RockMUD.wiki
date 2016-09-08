@@ -17,6 +17,6 @@ Client side handler:
 document.addEventListener('showAlert', function(e) {
     e.preventDefault();
 		
-    alert(e.data.alert);
+    alert(e.command.data.alert);
 }, false);
 ```
