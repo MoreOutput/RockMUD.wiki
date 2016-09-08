@@ -1,6 +1,6 @@
 Below is the listing of default game events for RockMUD core. To understand the event system please read [Building with Behaviors and AI](https://github.com/MoreOutput/RockMUD/wiki/Building-with-Behaviors-and-AI).
 
-Each fires at a specific time; however, onAlive() fires every 700 milliseconds.
+Each event fires at a specific time; however, onAlive() can be considered the generic heartbeat check by default it fires every 700 milliseconds.
 
 ##Area events##
 These are typically setup or persistence related:
@@ -41,39 +41,40 @@ Fired when the gameEntity is called on to sell something. Must return true or th
 ###onSell(gameEntity, roomObj, entityRequestingItem, item)###
 Fired when the gameEntity sells something.
 
-onBuy -- when the entity buys something
-beforeMove -- Before moving, must return true to continue
-onMove -- On a successful call to the move command
-onVisit -- Something enters the room the object is in
-onWear -- when the object is worn
-onRemove -- when the object is removed from eq
-onGet -- when the object arrives into inventory (items[])
-onGive -- when the object is removed from eq
-onDrop -- when the object is removed from eq
-onSay -- when the object is removed from eq
-onHunger -- when hunger ticks up
-onThirst -- when thirst ticks up
-onAttacked -- fires before being attacked
-onCrit -- on a critical hit
-onRound -- on a round of combat
-onWin -- won a fight
-onDeath -- dying
-onFlee -- when fleeing
-onOpponentFlee -- when the opponent flees
-onSkill -- on any skill
-onTired -- on zero moves
-onCommand
-onSkill
-onSpell
+###onBuy###
+###beforeMove###
+###onMove###
+###onVisit###
+###onWear###
+###onRemove###
+###onGet###
+###onGive###
+###onDrop###
+###onSay###
+###onHunger###
+###onThirst###
+###onAttacked###
+###onCrit###
+###onRound###
+###onWin###
+###onDeath###
+###onFlee###
+###onOpponentFlee###
+###onSkil###
+###onTired###
+###onCommand###
+###onSkill###
+###onSpell###
 
-Item events are specific to game items
-onPut
-beforeDrop
-onDrop
-beforeWear
-onWear
-onHit -- on each hit calculation if its a weapon
-onCrit
-beforeRemove
-onRemove
+##Item events##
+These events are specific to game items.
+###onPut###
+###beforeDrop###
+###onDrop###
+###beforeWear###
+###onWear###
+###onHit###
+###onCrit###
+###beforeRemove###
+###onRemove###
 
