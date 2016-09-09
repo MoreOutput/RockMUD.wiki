@@ -12,7 +12,7 @@ We will define a new mob. For now let it walk around an area and attack any enco
 In this case we will be using both the wander and the aggie behaviors.
 
 ```js
-// Both name and id properties are mandatory. Otherwise all items in a rooms
+// id property is mandatory. Otherwise all objects in a rooms. 
 // monsters[] array are extended with the entity.json template
 {
 name: 'Bugbear',
