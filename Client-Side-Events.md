@@ -5,7 +5,7 @@ Somewhere server-side we send a client a message with a defined evt property. In
 
 ```js
 World.msgPlayer(s, {
-    msg : '',
+    msg: '',
     evt: 'showAlert',
     data: {alert: 'Hello World'}
 });
