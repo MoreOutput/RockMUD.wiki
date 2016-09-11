@@ -13,5 +13,36 @@ Game configuration. Port, name, etc.
 ####/package.json####
 Standard npm package file to ease dependency installation (enabling 'npm install').
 
-###/src/###
+##/src/##
 All game code is found in this directory.
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+
+
+####/world.js####
+Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
