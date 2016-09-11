@@ -1,3 +1,9 @@
 It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Generally speaking there are four 'game objects': Entities, Items, Rooms, and Areas. This simplification does omit the notion of the overall 'world/game state', classes/races, ai behaviors and both players and mobs are represented by 'Entities'.
 
 In practical terms the above intends to say you'll encounter Character.getItem(player, command) rather than player.getItem(command).
+
+##Overview of directories and files##
+
+####/server.js####
+Server startup, command parsing, and public file access are defined in this file.
+
