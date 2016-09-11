@@ -5,5 +5,13 @@ In practical terms the above intends to say you'll encounter Character.getItem(p
 ##Overview of directories and files##
 
 ####/server.js####
-Server startup, command parsing, and public file access are defined in this file.
+Server startup, command parsing, and public file access.
 
+####/config.js####
+Game configuration. Port, name, etc.
+
+####/package.json####
+Standard npm package file to ease dependency installation (enabling 'npm install').
+
+###/src/###
+All game code is found in this directory.
