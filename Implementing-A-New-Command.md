@@ -1,4 +1,4 @@
-####Send a players hp to everyone in the current room.####
+###Send a players hp to everyone in the current room.###
 
 All incoming commands are parsed into a 'command object'. It takes the following form:
 
