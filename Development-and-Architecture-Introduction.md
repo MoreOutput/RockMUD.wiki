@@ -20,29 +20,29 @@ All game code is found in this directory.
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/commands.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/character.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/dice.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/rooms.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/skills.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/spells.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
 
 
-####/world.js####
+####/ticks.js####
 Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
