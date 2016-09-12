@@ -21,7 +21,9 @@ So to implement our 'report' command we add the following in src/Commands.js
 Commands.prototype.report = function(player, command) {
     var roomObj = World.getRoomObject(player.area, player.roomid);
    
-    World.msgPlayer(player, {msg: 'You report your status to everyone in the room'});
+    World.msgPlayer(player, {
+        msg: 'You report your status to everyone in the room'
+    });
 
     World.msgRoom(roomObj, {
         msg: player.displayName ' has ' +  player.chp + ' remaining hps.',
