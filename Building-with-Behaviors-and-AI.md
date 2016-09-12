@@ -15,9 +15,9 @@ In this case we will be using both the wander and the aggie behaviors.
 // id property is mandatory. Otherwise all objects in a rooms. 
 // monsters[] array are extended with the entity.json template
 {
-name: 'Bugbear',
-id: '10',
-behaviors: [{module: 'wander'}, {module: 'aggie'}]
+    name: 'Bugbear',
+    id: '10',
+    behaviors: [{module: 'wander'}, {module: 'aggie'}]
 }
 ```
 
@@ -27,10 +27,10 @@ We can change settings by toggling one of the behaviors properties. For example 
 
 ```js
 {
-name: 'Bugbear',
-id: '10',
-attackOnAlive: false,
-behaviors: [{module: 'wander'}, {module: 'aggie'}]
+    name: 'Bugbear',
+    id: '10',
+    attackOnAlive: false,
+    behaviors: [{module: 'wander'}, {module: 'aggie'}]
 }
 ```
 
