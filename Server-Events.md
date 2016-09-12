@@ -1,6 +1,6 @@
 Below is the listing of default game events for RockMUD core. To understand the event system please read [Building with Behaviors and AI](https://github.com/MoreOutput/RockMUD/wiki/Building-with-Behaviors-and-AI).
 
-Each event fires at a specific time; however, onAlive() can be considered the generic heartbeat check by default it fires every 700 milliseconds.
+Each event fires at a specific time; however, onAlive() can be considered the generic heartbeat ai check. By default onAlive() fires every 700 milliseconds.
 
 ##Area events##
 These are typically setup or persistence related:
