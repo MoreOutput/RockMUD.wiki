@@ -1,4 +1,4 @@
-Welcome to the RockMUD documentation. RockMUD is a JavaScript mud engine written to leverage websockets and to expedite the development of text based online games.
+Welcome to the RockMUD documentation. RockMUD is a JavaScript mud engine written to leverage websockets and to expedite the development of text based multiplayer games.
 
 ### Installation
 Basic node fare. Clone the repo, install socket.io if needed with 'npm install', and start the server with 'node server.js'.
