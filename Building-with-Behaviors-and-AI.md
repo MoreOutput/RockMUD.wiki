@@ -45,5 +45,6 @@ attackOnVisit: true, // fire onVisit
 attackOnAlive: true, // fire onAlive
 mobAggressive: false, // can attack mobs
 onlyAttackLarger: false, // will only attack things of larger size
-onlyAttackSmaller: false // will only attack things of smaller size
+onlyAttackSmaller: false, // will only attack things of smaller size
+revenge: false // only aggie against whatever attacked the mob last
 ```
