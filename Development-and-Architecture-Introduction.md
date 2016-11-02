@@ -13,7 +13,6 @@ The command object is created on the server, and takes the form:
     arg: '', // cast {spark} boar
     input: '', // cast spark {boar ...}
     number: 1, // augment target, cast spark 2.boar
-    roomObj: roomObj // optional
 }
 ```
 
