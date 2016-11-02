@@ -22,8 +22,6 @@ Once we have our command object we match directly against functions found in the
 Every usable command takes the following form in the Commands.js module.
 
 ```js
-    // the current room object is always attached to the given command object to prevent redundant lookups
-    // in any base command if the room is not there it is then automatically fetched.
     Cmds.prototype.test = function(player, commandObject) {};
 ```
 
