@@ -12,7 +12,7 @@ Lets jump right in.
 ###Goal 1: Obtaining a Climb Skill###
 A player should get a permanent addition to their skill list when they join the mud school; this happens via a 'say yes' command when in the same room as the Radghar mob found in midgaard_academy area.
 
-Radghar as his own ai behavior; lets open up /ai/radghar.js and go to the function defined for 'onSay'. The onSay event will fire each time something uses the say command in the same room as the passed in mob. The default code is pasted below:
+Radghar as his own ai behavior; lets open up /ai/radghar.js and go to the function defined for 'onSay'. The onSay event will fire each time something uses the say command in the same room as the passed in mob. The base code is pasted below:
 
 ```js
 	onSay: function(mob, roomObj, player, command) {
