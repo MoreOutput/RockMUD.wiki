@@ -27,7 +27,7 @@ Character.addSkill(entity, skillObj);
 ###Goal One: Ensuring we can easily process room-to-room movement with a climb requirement###
 Luckily this is a pretty easy thing to implement -- we can use the base movement events available to rooms. In this case onEnter and beforeEnter.
 
-> NOTE: There are a couple convenience property on room objects that enable wait-state and movement 'additions' without the need for scripting. They are waitMod and moveMod respectively.
+> NOTE: There are a couple of convenience properties on room objects that enable wait-state and movement increment without the need for scripting. They are waitMod and moveMod respectively.
 
 First lets add a new room to an area. In this example we'll use the Mud School -- midgaard_academy.
 
