@@ -16,7 +16,8 @@ The command object is created on the server, and takes the default form:
     number: 1, // augment target, cast detect hidden 2.ogre
 }
 
-// so the command 'cast detect hidden ogre' gives the following object to the **cast** command
+// so the command 'cast detect hidden ogre' 
+// gives the following object to the cast command
 
 {
     cmd: 'cast',
