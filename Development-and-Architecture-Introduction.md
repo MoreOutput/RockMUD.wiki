@@ -13,7 +13,7 @@ The command object is created on the server, and takes the default form:
     arg: '', // cast {detect hidden} ogre
     input: '', // cast detect hidden {ogre ...}
     last: '', // cast detect hidden {ogre}
-    number: 1 // augment target, cast detect hidden 2.ogre
+    number: 1 // argument target, cast detect hidden 2.ogre
 }
 
 // so the command 'cast detect hidden ogre' 
