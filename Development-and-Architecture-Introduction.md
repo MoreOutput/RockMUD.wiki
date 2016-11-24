@@ -4,16 +4,29 @@ In practical terms the above intends to say you'll encounter Character.getItem(p
 
 Every incoming message results in a 'command object' -- which is used as a generalized message passing structure for commands and some search functions.
 
-The command object is created on the server, and takes the form:
+The command object is created on the server, and takes the default form:
 
 ```js
 {
-    cmd: '', // {cast} spark boar
-    msg: '', // cast {spark boar}
-    arg: '', // cast {spark} boar
-    input: '', // cast spark {boar ...}
-    number: 1, // augment target, cast spark 2.boar
+    cmd: '', // {cast} detect hidden ogre
+    msg: '', // cast {detect hidden ogre}
+    arg: '', // cast {detect hidden} ogre
+    input: '', // cast detect hidden {ogre ...}
+    last: '', // cast detect hidden {ogre}
+    number: 1, // augment target, cast detect hidden 2.ogre
 }
+
+// so the command 'cast detect hidden ogre' gives the following object to the **cast** command
+
+{
+    cmd: 'cast',
+    msg: 'detect hidden ogre',
+    arg: 'detect hidden',
+    input: 'ogre',
+    last: 'ogre',
+    number: 1
+}
+
 ```
 
 Once we have our command object we match directly against functions found in the Commands module or Skills module. This allows new commands to have a simple api, stay roughly in one place, be easy to find and have easy access to the entire state of the game. These commands are triggered and given the expected parameters in server.js.
