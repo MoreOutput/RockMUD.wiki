@@ -53,32 +53,25 @@ Standard npm package file to ease dependency installation (enabling 'npm install
 All game code is found in this directory.
 
 ####/world.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+Initial world setup, container for connected players and areas. Helper functions for broadly grabbing game objects.
 
 ####/commands.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+All in-game commands.
 
 ####/character.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+World entity functions; along with character creation supplements.
 
 ####/dice.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+Dice rolling utility with various helper functions; for example: getStrMod, calExp, getMods
 
 ####/rooms.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+Functions related to parsing room data. Examples: getMerchants, getWaterSources, addItem.
 
 ####/skills.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+Class skills
 
 ####/spells.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
-
+Class Spells. Much like skills.js -- but triggered through a command -- generally 'cast'.
 
 ####/ticks.js####
-Initial world setup, container for connected players and areas. Convince functions for broadly grabbing game objects.
+Game timers. Things like decay time, in-game time, respawn, random save and a generic ai 'heartbeat' via the onAlive event.
