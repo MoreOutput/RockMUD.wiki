@@ -2,40 +2,39 @@ It's best to think of RockMUD as a set of namespaced functions (the namespaces b
 
 In practical terms the above intends to say you'll encounter Character.getItem(player, command) rather than player.getItem(command).
 
-Every incoming message results in a 'message object' which is then parsed into a 'command object'. The **command object** is used as a generalized message passing structure for all commands.
+###Overview of Command Processing###
 
-The command object is created on the server, and takes the default form:
+Every incoming message results in a **'message object**' which is then parsed into a **'command object'**. The **command object** is used as a generalized message passing structure for all commands. Messages from the front end and the corresponding responses must be **'message objects**'.
+
+To illustrate, lets assume a user enters 'say hello' on the client -- hoping to trigger the say command. When this happens the server will get a **command object** in the following form:
+
+```js
+    // emit must always be 'cmd' to pick up the rockmud websocket parser
+   // you could override this if/when you need a custom event outside of normal server operations
+    {msg: 'say hello', emit: 'cmd'}
+```
+
+The command object is created on the server, and will look like:
 
 ```js
 {
-    cmd: '', // {cast} detect hidden ogre
-    msg: '', // cast {detect hidden ogre}
-    arg: '', // cast {detect hidden} ogre
-    input: '', // cast detect hidden {ogre ...}
-    last: '', // cast detect hidden {ogre}
-    number: 1 // argument target, cast detect hidden 2.ogre
-}
-
-// so the command 'cast detect hidden ogre' 
-// gives the following object to the cast command
-
-{
-    cmd: 'cast',
-    msg: 'detect hidden ogre',
-    arg: 'detect hidden',
-    input: 'ogre',
-    last: 'ogre',
+    cmd: 'say',
+    msg: 'hello',
+    arg: 'hello',
+    input: 'hello',
+    last: 'hello',
     number: 1
 }
 
 ```
 
-Once we have our command object we match directly against functions found in the Commands module or Skills module. This allows new commands to have a simple api, stay roughly in one place, be easy to find and have easy access to the entire state of the game. These commands are triggered and given the expected parameters in server.js.
+Once we have our command object we match the cmds property directly against functions found in the Commands module or Skills module. This allows new commands to have a simple api, stay roughly in one place, be easy to find and have easy access to the entire state of the game. These commands are triggered and given the expected parameters in server.js.
 
 Every usable command takes the following form in the Commands.js module.
 
 ```js
-    Cmds.prototype.test = function(player, commandObject) {};
+    // command is our command object
+    Cmds.prototype.say = function(player, command) {};
 ```
 
 ###Overview of directories and files###
