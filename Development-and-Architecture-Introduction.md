@@ -6,7 +6,7 @@ In practical terms the above intends to say you'll encounter Character.getItem(p
 
 Every incoming message results in a **'message object**' which is then parsed into a **'command object'**. The **command object** is used as a generalized message passing structure for all commands. Messages from the front end and the corresponding responses must be **'message objects**'.
 
-To illustrate, lets assume a user enters 'cast detect hidden' on the client -- hoping to trigger the cast command. When this happens the server will get a **message object** in the following form:
+To illustrate, lets assume a user enters _'cast detect hidden'_ on the client -- hoping to trigger the cast command. When this happens the server will get a **message object** in the following form:
 
 ```js
     // emit must always be 'cmd' to pick up the rockmud websocket parser
