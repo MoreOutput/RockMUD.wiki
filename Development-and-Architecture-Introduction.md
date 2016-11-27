@@ -74,10 +74,10 @@ Class skills
 Class Spells. Much like skills.js -- but triggered through a command -- generally 'cast'.
 
 ####/ticks.js####
-Game timers. Things like decay time, in-game time, respawn, random save and a generic ai 'heartbeat' via the onAlive event.
+Game timers. Things like decay time, in-game time, respawn, random save and a generic AI 'heartbeat' via the onAlive event.
 
 ##/templates/##
-Skeletons for various game objects. Any objects found in the template can be expected to be on the equivalent in-game object. Templates are merged into related game objects upon boot via a custom extend method.
+Skeletons for various game objects. Any properties found on the template can be expected to be on the in-game object. Templates are merged into related game objects upon boot via a custom extend method.
 
 ####/entity.json####
 The template for all game creatures, including players.
