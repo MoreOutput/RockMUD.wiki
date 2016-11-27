@@ -20,13 +20,11 @@ So to implement our 'report' command we add the following in src/Commands.js
 
 ```js
 Commands.prototype.report = function(player, command) {
-    var roomObj = World.getRoomObject(player.area, player.roomid);
-   
     World.msgPlayer(player, {
         msg: 'You report your status to everyone in the room'
     });
 
-    World.msgRoom(roomObj, {
+    World.msgRoom(command.roomObj, {
         msg: player.displayName ' has ' +  player.chp + ' remaining hps.',
         // if this property is found the passed in names do not get the message
         // it can be an array of names
