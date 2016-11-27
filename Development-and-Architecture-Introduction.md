@@ -14,9 +14,10 @@ To illustrate, lets assume a user enters 'say hello' on the client -- hoping to 
     {msg: 'say hello', emit: 'cmd'}
 ```
 
-The command object is created on the server, and will look like:
+The command object is then created on the server, and will look like:
 
 ```js
+// this object is created in Commands.js, createCommandObject()
 {
     cmd: 'say',
     msg: 'hello',
