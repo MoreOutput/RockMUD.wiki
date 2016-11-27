@@ -10,7 +10,7 @@ To illustrate, lets assume a user enters 'say hello' on the client -- hoping to 
 
 ```js
     // emit must always be 'cmd' to pick up the rockmud websocket parser
-   // you could override this if/when you need a custom event outside of normal server operations
+   // you could override this if you need a custom event
     {msg: 'say hello', emit: 'cmd'}
 ```
 
