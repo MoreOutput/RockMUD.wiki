@@ -78,3 +78,18 @@ Game timers. Things like decay time, in-game time, respawn, random save and a ge
 
 ##/templates/##
 Skeletons for various game objects. Any objects found in the template can be expected to be on the equivalent in-game object. Templates are merged into related game objects upon boot via a custom extend method.
+
+####/entity.json####
+The template for all game creatures, including players.
+
+####/area.json####
+Object template for areas.
+
+####/room.json####
+Object template for rooms.
+
+####/item.json####
+Object template for game items.
+
+####/time.json####
+Template for the time tracking object attached to World.time.
