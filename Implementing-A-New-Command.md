@@ -8,8 +8,9 @@ All incoming commands are parsed into a 'command object'. It takes the following
     msg: '', // cast {spark boar}
     arg: '', // cast {spark} boar
     input: '', // cast spark {boar ...}
+    last: '', // cast spark {boar}
     number: 1, // augment target, cast spark 2.boar
-    roomObj: roomObj // optional
+    roomObj: roomObj // attached to all incoming user command objects
 }
 ```
 
