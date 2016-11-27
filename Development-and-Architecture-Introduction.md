@@ -2,7 +2,7 @@ It's best to think of RockMUD as a set of namespaced functions (the namespaces b
 
 In practical terms the above intends to say you'll encounter Character.getItem(player, command) rather than player.getItem(command).
 
-Every incoming message results in a 'command object' -- which is used as a generalized message passing structure for commands and some search functions.
+Every incoming message results in a 'message object' which is then parsed into a 'command object'. The **command object** is used as a generalized message passing structure for all commands.
 
 The command object is created on the server, and takes the default form:
 
