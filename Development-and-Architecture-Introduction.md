@@ -6,7 +6,7 @@ In practical terms the above intends to say you'll encounter Character.getItem(p
 
 Every incoming message results in a **'message object**' which is then parsed into a **'command object'**. The **command object** is used as a generalized message passing structure for all commands. Messages from the front end and the corresponding responses must be **'message objects**'.
 
-To illustrate, lets assume a user enters 'say hello' on the client -- hoping to trigger the say command. When this happens the server will get a **command object** in the following form:
+To illustrate, lets assume a user enters 'say hello' on the client -- hoping to trigger the say command. When this happens the server will get a **message object** in the following form:
 
 ```js
     // emit must always be 'cmd' to pick up the rockmud websocket parser
@@ -14,7 +14,7 @@ To illustrate, lets assume a user enters 'say hello' on the client -- hoping to 
     {msg: 'say hello', emit: 'cmd'}
 ```
 
-The command object is then created on the server, and will look like:
+A **command object** is then created on the server, and will look like:
 
 ```js
 // this object is created in Commands.js, createCommandObject()
