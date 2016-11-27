@@ -31,7 +31,8 @@ A **command object** is then created on the server, and will look like:
 
 Once we have our command object we match the cmds property directly against functions found in the Commands module or Skills module. This allows new commands to have a simple api, stay roughly in one place, be easy to find and have easy access to the entire state of the game. These commands are triggered and given the expected parameters in server.js.
 
-Every usable command takes the following form in the Commands.js module.
+Every usable command takes the following form in the Commands.js module. [You can learn more about command objects by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)
+
 
 ```js
     // command is our command object
