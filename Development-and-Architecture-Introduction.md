@@ -35,7 +35,7 @@ Every usable command takes the following form in the Commands.js module. [You ca
 
 
 ```js
-    // command is our command object
+    // the command parameter is our command object
     Cmds.prototype.cast = function(player, command) {};
 ```
 
