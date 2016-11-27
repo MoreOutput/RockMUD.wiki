@@ -29,6 +29,7 @@ Commands.prototype.report = function(player, command) {
     World.msgRoom(roomObj, {
         msg: player.displayName ' has ' +  player.chp + ' remaining hps.',
         // if this property is found the passed in names do not get the message
+        // it can be an array of names
         playerName: player.name 
     });
 };
