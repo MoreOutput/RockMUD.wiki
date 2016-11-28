@@ -34,7 +34,7 @@ We can change settings by toggling one of the behaviors properties. For example 
 }
 ```
 
-Switching the attackOnAlive property (which was put onto the entity when loaded) to false will omit the onAlive aggie check. Meaning the mob will now only attack players that walk into the room.
+Switching the attackOnAlive property (which was put onto the entity when loaded) to false will omit the onAlive aggie check. Meaning the mob will now only attack players that walk into the room -- e.g a portal or something would prevent the attack.
 
 Events of any type can always be avoided by toggling prevent[eventName] = true. In this case mob.preventOnAlive = true. We don't want to do that here because it would prevent our wander behavior from firing.
 
