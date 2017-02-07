@@ -1,6 +1,6 @@
-It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, items, generalized ai behaviors, time, and object templates.
+It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, iitems, generalized ai behaviors, game time, and object templates.
 
-In practical terms the above intends to say you'll encounter Character.getItem(player, command) rather than player.getItem(command).
+In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'.
 
 ###Overview of Command Processing###
 
