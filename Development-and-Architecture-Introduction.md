@@ -1,4 +1,4 @@
-It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, iitems, generalized ai behaviors, game time, and object templates.
+It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, items, generalized ai behaviors, game time, and object templates.
 
 In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'.
 
@@ -43,58 +43,61 @@ Every usable command takes the following form in the Commands.js module. [You ca
 Cmds.prototype.cast = function(player, command) {};
 ```
 
-###Overview of directories and files###
+### Overview of directories and files ###
 
-####/server.js####
+#### /server.js ####
 Server startup, command parsing, and public file access.
 
-####/config.js####
+#### /config.js ####
 Game configuration. Port, name, etc.
 
-####/package.json####
+#### /package.json ####
 Standard npm package file to ease dependency installation (enabling 'npm install').
 
-##/src/##
+## /src/ ##
 All game code is found in this directory.
 
-####/world.js####
+#### /world.js ####
 Initial world setup, container for connected players and areas. Helper functions for broadly grabbing game objects.
 
-####/commands.js####
+#### /commands.js ####
 All in-game commands.
 
-####/character.js####
+#### /character.js ####
 World entity functions; along with character creation supplements.
 
-####/dice.js####
+#### /dice.js ####
 Dice rolling utility with various helper functions; for example: getStrMod, calExp, getMods
 
-####/rooms.js####
+#### /rooms.js ####
 Functions related to parsing room data. Examples: getMerchants, getWaterSources, addItem.
 
-####/skills.js####
+#### /skills.js ####
 Class skills
 
-####/spells.js####
+#### /spells.js ####
 Class Spells. Much like skills.js -- but triggered through a command -- generally 'cast'.
 
-####/ticks.js####
+#### /ticks.js ####
 Game timers. Things like decay time, in-game time, respawn, random save and a generic AI 'heartbeat' via the onAlive event.
 
-##/templates/##
+## /templates/ ##
 Skeletons for various game objects. Any properties found on the template can be expected to be on the in-game object. Templates are merged into related game objects upon boot via a custom extend method.
 
-####/entity.json####
+#### /entity.json ####
 The template for all game creatures, including players.
 
-####/area.json####
+#### /area.json ####
 Object template for areas.
 
-####/room.json####
+#### /room.json ####
 Object template for rooms.
 
-####/item.json####
+#### /exit.json ####
+Object template for room exits.
+
+#### /item.json ####
 Object template for game items.
 
-####/time.json####
+#### /time.json ####
 Template for the time tracking object attached to World.time.
