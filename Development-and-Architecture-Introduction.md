@@ -24,6 +24,7 @@ A **command object** is then created on the server, and will look like:
     arg: 'detect hidden',
     input: 'hidden',
     last: 'hidden',
+    second: 'hidden',
     number: 1
 }
 
