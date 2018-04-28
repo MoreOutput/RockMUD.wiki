@@ -6,7 +6,7 @@ All incoming commands are parsed into a 'command object'. It takes the following
 {
     cmd: '', // {cast} spark boar
     msg: '', // cast {spark boar}
-    arg: '', // cast {spark} boar
+    arg: '', // cast {spark boar} ...
     input: '', // cast spark {boar ...}
     second: '', // cast { spark } boar
     last: '', // cast spark {boar}
