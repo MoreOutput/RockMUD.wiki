@@ -10,7 +10,7 @@ All incoming commands are parsed into a 'command object'. It takes the following
     input: '', // cast spark {boar ...}
     second: '', // cast { spark } boar
     last: '', // cast spark {boar}
-    number: 1, // augment target, cast spark 2.boar
+    number: 1, // input target, cast spark 2.boar
     roomObj: roomObj // attached to all incoming user command objects
 }
 ```
