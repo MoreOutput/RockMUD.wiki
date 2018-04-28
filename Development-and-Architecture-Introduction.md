@@ -4,7 +4,7 @@ In practical terms the above intends to say you'll encounter 'var item = Charact
 
 ## Overview of Command Processing 
 
-Every incoming message results in a **'message object**' which is then parsed into a **'command object'**. The **command object** is used as a generalized message passing structure for all commands. Messages from the front end and the corresponding responses must be **'message objects**'.
+Every incoming message take the form of a **'message object**' which is then parsed into a **'command object'** on the server. The **command object** is used as a generalized message passing structure for all commands.
 
 To illustrate, lets assume a user enters _'cast detect hidden'_ on the client -- hoping to trigger the cast command. When this happens the server will get a **message object** in the following form:
 
