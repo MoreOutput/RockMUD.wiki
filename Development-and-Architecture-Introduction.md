@@ -59,6 +59,7 @@ All game code is found in this directory.
 
 #### /world.js ####
 Initial world setup, container for connected players and areas. Helper functions for broadly grabbing game objects.
+Core message sending functions.
 
 #### /commands.js ####
 All in-game commands.
