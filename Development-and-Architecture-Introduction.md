@@ -25,7 +25,10 @@ A **command object** is then created on the server, and will look like:
     input: 'hidden',
     last: 'hidden',
     second: 'hidden',
-    number: 1
+    number: 1,
+    // as a convenience when a player sends over a command the server will attach the current room
+    // all base commands will grab the room from the calling entity if it is not given on this object
+    roomObj: {}
 }
 
 ```
