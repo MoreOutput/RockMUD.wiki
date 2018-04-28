@@ -2,7 +2,7 @@ It's best to think of RockMUD as a set of namespaced functions (the namespaces b
 
 In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'.
 
-###Overview of Command Processing###
+## Overview of Command Processing 
 
 Every incoming message results in a **'message object**' which is then parsed into a **'command object'**. The **command object** is used as a generalized message passing structure for all commands. Messages from the front end and the corresponding responses must be **'message objects**'.
 
