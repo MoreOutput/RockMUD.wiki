@@ -1,6 +1,6 @@
 It's best to think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, items, generalized ai behaviors, game time, and object templates.
 
-In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'.
+In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'. Just a further example, you will use player.name rather than player.getName().
 
 ## Overview of Command Processing 
 
@@ -8,10 +8,8 @@ Every incoming message take the form of a **'message object**' which is then par
 
 To illustrate, lets assume a user enters _'cast detect hidden'_ on the client -- hoping to trigger the cast command. When this happens the server will get a **message object** in the following form:
 
-```js
-// emit must always be 'cmd' to pick up the rockmud websocket parser
-// you could override this if you need a custom event
-{msg: 'cast detect hidden rok', emit: 'cmd'}
+```js 
+{msg: 'cast detect hidden rok'}
 ```
 
 A **command object** is then created on the server, and will look like:
