@@ -48,4 +48,4 @@ Now a player can type report and the following output can be expected:
 This should give you an idea of how RockMUD development generally works; every game command is implemented in this way.
 
 ### Alias
-If you wanted a player facing alias for our new report command (for example 'rep') you can expand the logic in your client file. RockMUDs public/js/rockmud-client.js serves as an example. This allows us to easily map various aliases to server commands while keeping a simple model. If you need more dynamic parsing, server side aliases, you can look at the createCommandObject function which generates the command object.
+If you wanted a player facing alias for our new report command (for example 'rep') you can expand the logic in your client file. RockMUDs public/js/rockmud-client.js serves as an example.
