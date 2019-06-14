@@ -18,15 +18,15 @@ A **command object** is then created on the server, and will look like:
 
 ```js
 // this object is created, for each incoming websocket 'command', in Commands.js, createCommandObject()
-	{
-		cmd: 'cast', 
-		msg: 'detect hidden rok',
-		arg: 'detect hidden',
-		input: 'rok',
-		last: 'rok',
-		second: 'detect',
-		number: 1
-	};
+{
+    cmd: 'cast', 
+    msg: 'detect hidden rok',
+    arg: 'detect hidden',
+    input: 'rok',
+    last: 'rok',
+    second: 'detect',
+    number: 1
+};
 
 ```
 
