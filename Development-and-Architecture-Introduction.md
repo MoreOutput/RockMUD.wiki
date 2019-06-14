@@ -17,16 +17,16 @@ To illustrate, lets assume a user enters _'cast detect hidden'_ on the client --
 A **command object** is then created on the server, and will look like:
 
 ```js
-// this object is created in Commands.js, createCommandObject()
-{
-    cmd: 'cast',
-    msg: 'detect hidden',
-    arg: 'detect hidden',
-    input: 'hidden',
-    last: 'hidden',
-    second: 'hidden',
-    number: 1,
-}
+// this object is created, for each incoming websocket 'command', in Commands.js, createCommandObject()
+	{
+		cmd: 'cast', 
+		msg: 'detect hidden rok',
+		arg: 'detect hidden',
+		input: 'rok',
+		last: 'rok',
+		second: 'detect',
+		number: 1
+	};
 
 ```
 
