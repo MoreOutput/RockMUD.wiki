@@ -11,13 +11,14 @@ To illustrate, lets assume a user enters _'cast detect hidden'_ on the client --
 ```js
 // emit must always be 'cmd' to pick up the rockmud websocket parser
 // you could override this if you need a custom event
-{msg: 'cast detect hidden', emit: 'cmd'}
+{msg: 'cast detect hidden rok', emit: 'cmd'}
 ```
 
 A **command object** is then created on the server, and will look like:
 
 ```js
-// this object is created, for each incoming websocket 'command', in Commands.js, createCommandObject()
+// this object is created, for each incoming websocket 'command',
+// in Commands.js, createCommandObject()
 {
     cmd: 'cast', 
     msg: 'detect hidden rok',
