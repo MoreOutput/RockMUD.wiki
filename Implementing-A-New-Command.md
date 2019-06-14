@@ -15,7 +15,7 @@ All incoming commands are parsed into a 'command object'. It takes the following
 }
 ```
 
-The cmd property (command.cmd) is matched against the functions on the Commands module. If it's found the player object and the command object are passed in. All commands work this way. There is no command white-list. 
+The cmd property (command.cmd) is matched against the functions on the Commands module. If it's found the player object and the command object are passed in. All commands work this way. **There is no command white-list**. 
 
 So to implement our 'report' command we add the following in src/Commands.js
 
