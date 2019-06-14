@@ -45,12 +45,7 @@ Now a player can type report and the following output can be expected:
 > Ghar has 55 remaining hps.
  
 
-This should give you an idea of how RockMUD development generally works; every game command is implemented in this way. Ideally they should be written in a way that allows mobs and players to use them, so they can be used in AI. As another example say we wanted to fire the report command from a mobs perspective (giving the room the mobs hps) we would do the following in the AI:
+This should give you an idea of how RockMUD development generally works; every game command is implemented in this way.
 
-```js
-Cmd.report(mob);
-// if we had a room object we could avoid a redundant lookup with
-// Cmd.report(mob, {roomObj: roomObj});
-```
-
+### Alias
 If you wanted a player facing alias for our new report command (for example 'rep') you can expand the logic in your client file. RockMUDs public/js/rockmud-client.js serves as an example. This allows us to easily map various aliases to server commands while keeping a simple model. If you need more dynamic parsing, server side aliases, you can look at the createCommandObject function which generates the command object.
