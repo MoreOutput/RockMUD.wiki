@@ -1,8 +1,12 @@
+In a rush to get moving? Check out how to add a command [by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)
+
+## Overview
+
 Think of RockMUD as a set of namespaced functions (the namespaces being the modules found within /src) that take in or manipulate the game objects. Game objects are things like players, areas, mobs, items, generalized ai behaviors, game time, and object templates.
 
 In practical terms the above intends to say you'll encounter 'var item = Character.getItem(player, command)' rather than 'var item = player.getItem(command)'. Just a further example, you will use player.name rather than player.getName().
 
-## Overview of Command Processing 
+## Command Processing 
 
 Every incoming client message is a **'message object**' which is then parsed into a **'command object'** on the server. The **command object** is used as a generalized message passing structure for all commands.
 
