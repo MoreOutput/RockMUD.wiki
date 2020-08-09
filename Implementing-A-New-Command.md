@@ -1,4 +1,4 @@
-### Send a players hp to everyone in the current room.
+### Send a players HP to everyone in the current room.
 
 Lets add a 'report' command that will give the command issuer's current HP to their current Room.
 
