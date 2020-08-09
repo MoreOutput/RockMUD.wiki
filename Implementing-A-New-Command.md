@@ -1,51 +1,21 @@
 ### Send a players hp to everyone in the current room.
 
-All incoming commands are parsed into a 'command object'. It takes the following form:
+Lets add a 'report' command that will give the command issuer's current HP to their current Room.
+
+First add new file 'report.js' to src/commands (note that new commands can be added directly into commands.js).
 
 ```js
-{
-    cmd: '', // {cast} spark boar
-    msg: '', // cast {spark boar}
-    arg: '', // cast {spark boar} ...
-    input: '', // cast spark {boar ...}
-    second: '', // cast { spark } boar
-    last: '', // cast spark {boar}
-    number: 1, // input target, cast spark 2.boar
-    roomObj: roomObj // attached to all incoming user command objects
-}
-```
+'use strict'
+var World = require('../world');
 
-The cmd property (command.cmd) is matched against the functions on the Commands module. If it's found the player object and the command object are passed in. All commands work this way. **There is no command white-list**. 
-
-So to implement our 'report' command we add the following in src/Commands.js
-
-```js
-Commands.prototype.report = function(player, command) {
-    World.msgPlayer(player, {
-        msg: 'You report your status to everyone in the room'
-    });
-
+module.exports = function(entity, command) {
     World.msgRoom(command.roomObj, {
-        msg: player.displayName ' has ' +  player.chp + ' remaining hps.',
-        // if this property is found the passed in names do not get the message
-        // it can be an array of names
-        playerName: player.name 
+        msg: 'Current HP: ' +  player.chp
     });
 };
 ```
 
-Now a player can type report and the following output can be expected:
+Now when you restart the server you can expect a 'report' command to give every player in the room the callers current HP.
 
-**The player gets:**
-
-> You report your status to everyone in the room
-
-**Everyone else in the room receives:**
-
-> Ghar has 55 remaining hps.
- 
-
-This should give you an idea of how RockMUD development generally works; every game command is implemented in this way.
-
-### Alias
+### Aliases
 If you wanted a player facing alias for our new report command (for example 'rep') you can expand the logic in your client file. RockMUDs public/js/rockmud-client.js serves as an example.
