@@ -31,10 +31,12 @@ A **command object** is then created on the server, and will look like:
 
 Once we have our command object we match the cmds property directly against functions found in the Commands module or Skills module.
 
-Every usable command takes the following form in the Commands.js module. [You can learn more about command objects by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)
+Every usable command takes the form below. [You can learn more about command objects by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)
 
 
 ```js
-// the command parameter is our command object
-Cmds.prototype.cast = function(player, command) {};
+// RockMUD Command
+// @entity = entity issuing the command
+// @command = command object
+function(entity, command) {};
 ```
