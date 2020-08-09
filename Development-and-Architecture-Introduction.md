@@ -1,4 +1,4 @@
-In a rush to get moving? Check out how to add a command [by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)
+**In a rush to get moving? Check out how to add a command [by reading the command tutorial.](https://github.com/MoreOutput/RockMUD/wiki/Implementing-A-New-Command)**
 
 ## Overview
 
