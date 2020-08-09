@@ -1,7 +1,7 @@
-RockMUD is a JavaScript mud engine written to leverage websockets and to expedite the development of text based multiplayer games.
+RockMUD is a MUD engine.
 
 ### Installation
-Basic node fare. Clone the repo, npm install, and start the server with 'node server.js'.
+Clone the repo, npm install, and start the server with 'node server.js'.
 
 RockMUD will default to the port value found in config.js (3001) if nothing is found on process.env.PORT.
 
