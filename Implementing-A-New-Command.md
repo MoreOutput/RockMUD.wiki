@@ -10,7 +10,7 @@ var World = require('../world');
 
 module.exports = function(entity, command) {
     World.msgRoom(command.roomObj, {
-        msg: 'Current HP: ' +  player.chp
+        msg: 'Current HP: ' +  entity.chp
     });
 };
 ```
